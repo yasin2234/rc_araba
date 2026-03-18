@@ -1,0 +1,5 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="20dp"/>   <!-- Kenarları yuvarlatır -->
+    <solid android:color="#1976D2"/>  <!-- Varsayılan renk (istediğin renkle değiştirebilirsin) -->
+</shape>

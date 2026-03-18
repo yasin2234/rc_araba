@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:background="@drawable/gradient_background"
+    android:padding="16dp">
+
+    <!-- Bluetooth Durum -->
+    <View
+        android:id="@+id/btStatus"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/bt_red"/>
+
+    <TextView
+        android:id="@+id/txtBtStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bağlı değil"
+        android:textColor="#FFFFFF"
+        android:layout_gravity="center"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Bluetooth Tara -->
+    <Button
+        android:id="@+id/btnScan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bluetooth Tara"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#1976D2"/>
+
+    <!-- Cihaz Listesi -->
+    <ListView
+        android:id="@+id/listDevices"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginTop="10dp"/>
+
+    <!-- JOYSTICK -->
+    <FrameLayout
+        android:id="@+id/joystick"
+        android:layout_width="350dp"
+        android:layout_height="350dp"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center"/>
+
+    <!-- FARLAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="30dp">
+
+        <ImageButton
+            android:id="@+id/btnFrontLight"
+            android:src="@drawable/ic_front_light"
+            android:backgroundTint="#FFC107"
+            android:layout_width="80dp"
+            android:layout_height="80dp"/>
+
+        <ImageButton
+            android:id="@+id/btnRearLight"
+            android:src="@drawable/ic_rear_light"
+            android:backgroundTint="#FFC107"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="10dp"/>
+
+        <ImageButton
+            android:id="@+id/btnDortluLight"
+            android:src="@drawable/ic_hazard"
+            android:backgroundTint="#FFC107"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginStart="10dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>
